@@ -1,12 +1,12 @@
-Welcome to the KaleidoscopeCookery wiki!
+# Welcome to the KaleidoscopeCookery wiki!
 
-## 阅前须知
+##⭐ 阅前须知
 本wiki内容将跟随开发更新而作调整，早期版本内容或不适用
 ###  
 ###  
 ###  
 ###   
-## 兼容性  
+##⭐ 版本  
 | 版本       | Forge | Fabric | NeoForge |  
 |------------|-------|--------|----------|  
 | 1.20.1     | ✅    | ✅     | ❌     |  
@@ -15,7 +15,7 @@ Welcome to the KaleidoscopeCookery wiki!
 ###  
 ###  
 ###   
-## 语言贡献
+##⭐ 语言贡献
 我们非常欢迎喜爱本模组的玩家提供不同的语言文件，如果您愿意提供更为丰富的翻译文本，我们将表示无比感谢！
 您可以仿照基准文件制作相应的语言包，并提交给我们。
 截至目前的kaleidoscope cookery 1.0.3版本我们已经收到了多份文本，以下是相关对照表：
@@ -26,6 +26,13 @@ Welcome to the KaleidoscopeCookery wiki!
 | ja_jp     |ink091411| 社区提供     | 
 | lzh     |Bei Dou| 社区提供     | 
 | zh_tw     |星野栄治| 社区提供     | 
+
+
+##⭐ 目录
+1. [快速入门](#-快速入门)
+2. [厨具图鉴](#-厨具图鉴) 
+3. [食谱大全](#-食谱大全)
+4. [常见问题](#-常见问题)
 
 
 
