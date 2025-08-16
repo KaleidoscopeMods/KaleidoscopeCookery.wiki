@@ -23,6 +23,7 @@ Welcome to the KaleidoscopeCookery wiki!
 
 
 ## 目录
+[kaleidoscope cookery主页](https://github.com/KaleidoscopeMods/KaleidoscopeCookery/wiki)
 [KubeJS 模组合成兼容](https://github.com/KaleidoscopeMods/KaleidoscopeCookery/wiki/KubeJS-%E6%A8%A1%E7%BB%84%E5%90%88%E6%88%90%E5%85%BC%E5%AE%B9)
 
 
