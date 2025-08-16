@@ -26,7 +26,7 @@ Welcome to the KaleidoscopeCookery wiki!
 1. [快速入门](#-快速入门)
 2. [厨具图鉴](#-厨具图鉴) 
 3. [食谱大全](#-食谱大全)
-4. [KubeJS模组合成兼容](./KubeJS 模组合成兼容)  
+4. [KubeJS模组合成兼容](./[KubeJS 模组合成兼容](https://github.com/KaleidoscopeMods/KaleidoscopeCookery/wiki/KubeJS-%E6%A8%A1%E7%BB%84%E5%90%88%E6%88%90%E5%85%BC%E5%AE%B9))  
 
 
 
