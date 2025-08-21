@@ -2,6 +2,8 @@ Welcome to the KaleidoscopeCookery wiki!
 
 ## 阅前须知
 本wiki内容将跟随开发更新而作调整，早期版本内容或不适用
+## 未完成
+本wiki尚未完成建设
 
 ## 版本
 | 版本       | Forge | Fabric | NeoForge |  
